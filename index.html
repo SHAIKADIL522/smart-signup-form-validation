@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="logo">✦</div>
+      <h1>Create Account</h1>
+      <p class="subtitle">Join us — it only takes a second.</p>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input
+        type="email"
+        id="email"
+        placeholder="you@example.com"
+        autocomplete="off"
+        oninput="validateEmail()"
+      />
+      <span id="email-error" class="msg error hidden">
+        ✗ Must be &gt;3 chars and contain "@" and "."
+      </span>
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="Min. 8 characters"
+        oninput="validatePassword()"
+      />
+      <span id="password-error" class="msg error hidden">
+        ✗ Password must be more than 8 characters
+      </span>
+    </div>
+
+    <span id="success-msg" class="msg success hidden">
+      ✔ All good to go!
+    </span>
+
+    <button type="button" id="submit-btn" onclick="handleSubmit()" disabled>
+      Sign Up
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
